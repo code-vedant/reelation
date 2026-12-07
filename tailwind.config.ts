@@ -12,7 +12,7 @@ export default {
           background: "#121212",
           primary: "#1E1E1E",
           secondary: "#292929",
-          accent: "#E63946",
+          accent: "#8B5CF6",
           text: "#E0E0E0",
           subtext: "#B0B0B0",
           border: "#333333",
